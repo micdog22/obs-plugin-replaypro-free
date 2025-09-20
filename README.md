@@ -1,5 +1,5 @@
 
-# ReplayPro Free — Gerenciador de Replay Buffer para OBS (Script Python)
+# ReplayPro Free - Gerenciador de Replay Buffer para OBS (Script Python)
 
 Gerencia o **Replay Buffer** com hotkeys, salva clipes com **nomes personalizáveis** e grava **marcadores** (markers) em CSV durante a live.
 
