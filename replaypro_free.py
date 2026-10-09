@@ -1,5 +1,5 @@
 
-# ReplayPro Free — OBS Replay Buffer helper
+# ReplayPro Free: OBS Replay Buffer helper
 # Instalar: OBS > Tools > Scripts > + > este arquivo
 # Defina atalhos em Settings > Hotkeys (Script: ReplayPro Free)
 
